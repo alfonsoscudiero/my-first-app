@@ -14,6 +14,6 @@ import { AppComponent } from './app';
   providers: [
     provideBrowserGlobalErrorListeners(),
   ],
-  bootstrap: [AppCompo]
+  bootstrap: [AppComponent]
 })
 export class AppModule { }
